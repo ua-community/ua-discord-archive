@@ -1,0 +1,1 @@
+MacOS > TryXeOS.app > Apple Virtualization Framework > XeOS (alpine linux) > Wayland > SuperUA (chromium + superframe patches) > IWA desktop shell > "Web Browser" app > controlled frame > unkernel.dev > wasm > linux > chromium > userandagents.com
