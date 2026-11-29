@@ -1,0 +1,1 @@
+Yeah good question maybe its poss to have a graphics driver that maps back to host
