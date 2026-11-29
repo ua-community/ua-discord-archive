@@ -1,0 +1,1 @@
+I think maybe we can add add opt in tester mode in the installer where it connects via eth (or prompts for wifi) early and then uploads diagnostics, device info, boot logs, etc to collector we can use to spot issues and fix.
