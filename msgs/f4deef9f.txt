@@ -1,0 +1,1 @@
+Smolvm improved TryXeOS in a bunch of ways (startup speed, ram, etc) but caused issues with zero copy GPU rendering and direct core audio so I’m testing some patches to bring it up to par. Can share with smolvm upstream  if they prove to work well.
