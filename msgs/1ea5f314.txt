@@ -1,0 +1,1 @@
+Next dopamine bumps are seeing the TryXeOS idle cpu drop to near zero (with other fixes), testing speed up of my slimmed chromium patched, then seeing boot times improve on bare metal and testing various new features like USB devices, working wifi and such.
