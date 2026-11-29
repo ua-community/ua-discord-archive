@@ -1,0 +1,1 @@
+So it works but it introduced a gitch (fixing) and I lost zero copy and VRR by default. So not happy with that, gonna toggle it off again and leave it optional until I can match the version with just webgl. Its not worth it to sacrifice perf everywhere for that webgpu. Its a quirk of how it the zero copy stuff works on mac os that web gpu isnt supported there.
