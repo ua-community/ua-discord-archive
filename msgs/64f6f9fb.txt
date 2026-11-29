@@ -1,0 +1,6 @@
+yeah its important to note that most of the isolation work we do at the moment is focusing on general layers and capabilty/ making perf usable not so much on makint the isolations actually safe and audited. same goes for the smol team. for me one of the important aspects in this page is this, which is also why i trusted them "smolvm: Disclosure was among the strongest in the set (reply in three days; no SECURITY.md, but other channels worked)."  i would currently ONLY  run fully untrusted code in smolvm with the following additional setup:
+- curstom seatbelt around smol
+- gvisor kernel in the docker setup
+- baseline sec of the docker config like seccomn, bubblewrap, non root, cap drop etc
+
+!!
