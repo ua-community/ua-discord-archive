@@ -1,0 +1,1 @@
+Overnight worked though desktop os daily driver essentials, added agent interface protocols, and then switched to rust. Today I’ll work more on testing with real hardware and speeding up boot time. Already halved from 20s to 10s on bare metal but want to make it feel as close to instant as possible. Also trying smolvm for the TryXeOS app.
