@@ -1,0 +1,1 @@
+Intel n100 mini pc now with working wifi and installer, prev failed as didn’t recognize emmc. Want to test perf outside this “desktop” ui in plain old chromium. Will package chromium, superua, and add icons to launch then so can compare. 60ish fps at QHD 120hz. Feels like it could be better but it is a tiny device. MESA Intel UHD
