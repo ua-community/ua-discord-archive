@@ -1,0 +1,1 @@
+i regularly reevaluate microsandbox but its more focued on ad hoc agent sandbox not a generic vm layer. apart from that its nearly same impl as smol but has no benefit for us. should be possible to make run if you need micrrosandbox for some reason, why are you so locked into that btw?
