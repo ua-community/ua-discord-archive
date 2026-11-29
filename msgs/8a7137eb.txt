@@ -1,0 +1,1 @@
+yeah i think its fine to collect all logs in internal db and have the opt in when we ask to share with us its really crucial in dev mode you have the diagnostics and this way we also allow users sharing past events with us if we need to help
