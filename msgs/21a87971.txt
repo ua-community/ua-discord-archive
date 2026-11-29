@@ -1,0 +1,1 @@
+First spark boot attempt appears to be fail. Disabled sec boot (next verion has way to enroll the key). Got to installer menu, choose live, black with flashing _. So something happening at leaat. Next should fix fingers crossed.
