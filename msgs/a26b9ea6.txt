@@ -1,0 +1,1 @@
+ive got builds for x86 and arm ready for bare metal testing too. tons of improvements to check there. will test on intel mini pc, ryzen mini pc, ryzen pc with gpu, strix, spark, and whatever else i can find.
