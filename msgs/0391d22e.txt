@@ -1,0 +1,7 @@
+reply from neon... 
+
+"thanks for sharing! Good catch — we just checked our stack against that NebuSec (sandboxgym.io) report.
+
+That audit tested a July 4, 2026 snapshot of smolvm (c3842d26). Since then the smolvm team added SECURITY.md and published 49 security advisories — all patched by v1.36.0 (including the virtio-fs DAX moffset + len integer-overflow VMM escape in GHSA-9m3q-66qm-h7xr, host-enforced read-only mounts/packed layers in GHSA-pm5r-23wh-2j8m + macOS virtiofs symlink fixes, and the Create-API / CSRF / host-path checks).
+
+We're pinned to smolvm v1.37.7 + current libkrun (83f7f59) and verified those fixes directly in source — plus we don't expose smolvm's HTTP create API or shared virtio-fs DAX layers in our setup (direct-boot read-only disk in TryXeOS, and locked-down DynamicUser=yes policy wrapper in XeOS). Definitely worth keeping an eye on sandboxgym.io though"
