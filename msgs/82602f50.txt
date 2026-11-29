@@ -1,0 +1,1 @@
+Gonna call it a night after I get this pesky Spark working. The arm build runs on Mac so should be similar.
