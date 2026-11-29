@@ -1,0 +1,1 @@
+I’ve got a whole bunch of jetkvm minis on order that hopefully show up in a few weeks. Once those arrive I can setup a little lab of varied test devices for automated real hardware tests.
