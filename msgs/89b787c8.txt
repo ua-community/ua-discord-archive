@@ -1,0 +1,1 @@
+Webgpu works now in TryXeOS Mac app
