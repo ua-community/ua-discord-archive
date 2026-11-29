@@ -1,0 +1,1 @@
+Baseline here was already optimized a bunch before I tried moving over to smolvm. Needs one ore two more patches but looking like a winner.
