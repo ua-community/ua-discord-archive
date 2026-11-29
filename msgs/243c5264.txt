@@ -1,0 +1,2 @@
+Currently XeOS bundles custom
+Chromium and when there is a browser release will need to do delta os partition update to other partition and reboot. Kinda embedded appliance style. I think makes sense to move it to be able to update browser engine and IWA independently OTA so just reload is needed. While doing that might as well create diff chromium build profiles for diff popular cpu / GPU combos to eek out a bit more of a win in perf. The installer can ship with common one and after or during install can OTA to the best for the hardware profile.
