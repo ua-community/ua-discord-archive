@@ -1,0 +1,1 @@
+One poss sec feature for XeOS would be to run untrusted controlled frames (origins) in a chromium engine that is itself wrapped in a microvm.
