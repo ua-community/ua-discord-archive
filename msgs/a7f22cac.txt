@@ -1,0 +1,1 @@
+This is a good point the installer could be used to upload the last logs or whatever if an install got bricked somehow.
