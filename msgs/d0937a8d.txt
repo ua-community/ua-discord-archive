@@ -1,0 +1,1 @@
+i mean it did boot but didnt load the graphics driver as its just the live cd, since this iso is just for spark it might as well include it/
