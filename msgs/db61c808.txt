@@ -1,0 +1,1 @@
+Live worked great, installed emmc, perf ok for device. Next build will add stock chromium, superua (standalone profile), in addition to desktop "web browser" using controlled frame. Enable widevine eula / download failed due to everything being locked down. Fix coming next build.
