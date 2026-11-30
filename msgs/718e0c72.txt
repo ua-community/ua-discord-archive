@@ -1,0 +1,1 @@
+In the past they added android apps support to chromeos, I guess this is sorta the other way round.
