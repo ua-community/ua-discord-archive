@@ -1,0 +1,5 @@
+Thanks for sharing. The isolate untrusted origins in a vm idea is just an idea at this point and as you point out probably cant be done with gpu rendering safely without SR-IOV. Thats probably the correct tradeoff. 
+
+TryXeOS on macOS (smolvm + VirGL/Venus): just a single-user local dev/test harness on Mac (where crosvm/minijail/Linux cross-domain aren't available) to get a smooth 120 Hz preview of XeOS without dual-booting. In actual Xe Computer on macOS, smolvm only runs headless backend microVMs with no --gpu. 
+
+Hardened microVMs for untrusted Chromium tabs on Linux (XeOS): 100% with you - for hostile tabs we shouldn't expose host GPU APIs via smolvm at all. crosvm / Cloud Hypervisor with per-device jailing and pure cross-domain wl_shm (CPU raster in guest, GPU composite only on host) makes way more sense there, reserving Venus/SR-IOV only for trusted 3D workloads.
