@@ -1,0 +1,1 @@
+thanks for sharing, worth investigating crosvm backend for smol dont think this replaces smol but the virt backend?
