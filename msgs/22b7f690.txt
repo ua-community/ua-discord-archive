@@ -1,0 +1,1 @@
+open version on atproto seems obvious, is something already out there?
