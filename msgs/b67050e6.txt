@@ -1,0 +1,1 @@
+Note this is just for TryXeOS.app an app I made to test XeOS on MacOS as I'm getting various parts working. Xe Computer does not use this.
