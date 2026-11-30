@@ -1,0 +1,1 @@
+i think google stopped adding stuff to AOSP, bundling more and more stuff into google play services and other stuff on top. Not sure about desktop mode. Although apparently thats diff than GooglebookOS
