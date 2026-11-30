@@ -1,0 +1,1 @@
+At least from my understanding while chromeos had chromium mos. I think googlebookos (who names it) is closed source on top of AOSP base
