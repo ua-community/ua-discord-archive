@@ -3,3 +3,4 @@ https://github.github.com/gh-aw
 https://skillbay.dev
 https://languid.ai/
 https://github.com/Rhizomatica/OSX-KVM
+https://github.com/p-e-w/heretic/issues/601
