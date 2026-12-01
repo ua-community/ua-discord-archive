@@ -1,0 +1,1 @@
+XeOS base runs same now on top of deb, arch, & nix 🙂 This has already helped finding bugs and spotting when something isn't quite right. Essentially they all provide the same base that the rest of Xe sits on top of.
