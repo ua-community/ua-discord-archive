@@ -1,0 +1,1 @@
+Testing buildroot base in unkernel (wasm). boots in 147ms (doesnt include browser parts, coming next).
