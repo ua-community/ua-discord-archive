@@ -1,0 +1,1 @@
+Protocol-first implementations of end user software: "OMG I'M NOT CONNECTED OK WAIT I AM NOW I'M GETTING MESSAGES WAIT FOR IT"
