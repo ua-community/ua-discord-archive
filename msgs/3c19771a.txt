@@ -1,0 +1,1 @@
+They do also have a free discord bridge, including backfill, out of the box! Seems to work very well.
