@@ -1,0 +1,1 @@
+Also stated building out device test lab and tested on about 6 real world devices.
