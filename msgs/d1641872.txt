@@ -1,0 +1,9 @@
+hi all!
+
+i've been working with https://www.mozilla.org for the last few weeks to build prototypes of what an open agentic web could look like: agents discovering and using websites alongside their users, with richer interfaces than just chat.
+
+something that was particularly exciting to me was using my agent to explore books on my reading app, https://tale.fyi, _with_ me instead of _for_ me.
+
+here's a demo of what that experience feels like on a modified goose:
+
+https://www.loom.com/share/7d0077f1d5f34e72be226b9a481b09aa
