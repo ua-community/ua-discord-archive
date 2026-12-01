@@ -1,0 +1,5 @@
+https://mu.social/profile/robin.berjon.com/post/3n3mboxrmy22q
+
+_And_ we are getting embedded webtiles! No host API yet to get records etc yet but cool first step.
+
+iirc some people work on a standardized host API here?
