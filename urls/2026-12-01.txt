@@ -11,3 +11,4 @@ https://atmosphere.coop/updates/introducing-the-log-in-with-atmosphere-project-c
 https://thesis.truffle.net/introduction
 https://comail.at
 https://github.com/superultrainc/pods
+https://atmo.rsvp/p/atproto.nl/e/3myovt5nch42b
