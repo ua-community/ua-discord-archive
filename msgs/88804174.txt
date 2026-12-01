@@ -1,0 +1,1 @@
+First release that should get working delta updates OTA rolling out. OTA for both base OS, browser engine, and IWA parts.
