@@ -1,0 +1,1 @@
+Might experiment in labs doing a chromiumos base too for comparison. It’s a dead platform really but might help with ability to support old Chromebooks etc
