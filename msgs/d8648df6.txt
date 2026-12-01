@@ -1,0 +1,1 @@
+chatgpt will not even allow opening the local cached chats if the api is unreachable. #replaceAllSoftware #localFirst
