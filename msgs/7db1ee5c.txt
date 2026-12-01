@@ -1,0 +1,3 @@
+and not so positive news... 
+
+A red-team tool that sideloads IWAs past the allowlist is getting attention: [@ipurple](https://x.com/ipurple/status/2127410398056030708) shared [SilentChrome-BOF](https://github.com/kingofthenops/silentchrome-bof), which installs an IWA with Direct Sockets on stock Chrome on Windows by writing the install record into the profile and generating its own key-distribution component. We already had the repo in the knowledge base; what's new is the attention. Google may respond by locking down that component, which would affect any user-owned trust-root or offline install path for Xenon, and it's ammunition in the safety debate.
