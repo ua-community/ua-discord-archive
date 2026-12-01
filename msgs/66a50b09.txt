@@ -1,0 +1,1 @@
+What if <controlledframe> was a web component that loaded and renderd in wasm in <4s, that might be interesting for doing demos where you need a <controlledframe> but dont have one.
