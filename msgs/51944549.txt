@@ -1,0 +1,1 @@
+Web browsers have been implementing on top of a protocol for a long time, so they've got some things nailed. For example, decision making around how and when you communicate plumbing work vs things the user needs to know about and act on.
