@@ -1,0 +1,1 @@
+You still own your data in an atproto space, self hosted if you self host your PDS
