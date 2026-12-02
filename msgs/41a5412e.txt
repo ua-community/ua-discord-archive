@@ -1,0 +1,8 @@
+```Quick reel from the past couple days on XeOS — what we worked on and why:
+
+- Locked onto 2 layers (Debian 13 desktop + <controlledframe> browser) — froze side-quests so we actually ship a daily-driver OS people can use.
+- SuperFrame Chromium 160 (160.0.8195.0) + real WebCompat — fixed <controlledframe> permissions, OAuth popups, media capture & dialogs (38/0 live checks) so real web apps don't break inside the shell.
+- Delegate Frame + red-team hardening — scoped single-folder access for web apps/agents with staged diffs, rollback & auto-revoke on tab close/nav, so agents can do real work without touching the rest of your machine.
+- User Mods + WebMCP (27 verified packs + Darc integration) — declarative, reversible site packs (like YouTube Pro) & clean agent page tools without sketchy extensions.
+- Zero-install WASM try-it ramp (<try-controlledframe> + wland.wasm) — real Linux + Chromium 160 booting in a normal browser tab (~342 ms warm restore, ~47 fps VirGL) so anyone can poke it before downloading TryXeOS or flashing a USB.
+- Shell UX, TryXeOS & laptop polish — closed major desktop UX rough edges, hardened Mac/Linux/Win launchers, and started suspend/keys/hotplug + safe USB installer work for external dogfooders.```
