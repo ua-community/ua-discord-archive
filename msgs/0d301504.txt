@@ -1,0 +1,1 @@
+yeah, its also interesting code golf for how fast can we make it load, what dont we need to include
