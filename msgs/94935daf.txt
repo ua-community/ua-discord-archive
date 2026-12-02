@@ -1,0 +1,1 @@
+could also imagine iroh wasm would be good to proxy to other devices from the embeded chrome ?
