@@ -1,0 +1,1 @@
+how about the networking that would still need a bridge or proxy to use non embeddable websites so not much more capable than iframe emulation?
