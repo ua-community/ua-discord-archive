@@ -1,0 +1,1 @@
+Having it hill climb on whats the most minimal stack we can get controlled frame running on. Linux side already very slim (buildroot, wland, custom chromium), now working on slimming chromium doing builds without any of the chrome ui parts (shell only). Im sure there are whole large parts can be left out.
