@@ -1,0 +1,1 @@
+And it's unopinionated about how the hosting DID works
