@@ -1,0 +1,1 @@
+3hrs of hill climbing and a little preload on page load (i guess thats cheating a little) and it now loads in.. 100ms !
