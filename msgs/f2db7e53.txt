@@ -1,0 +1,1 @@
+controlledframe in safari (10x slower boot).
