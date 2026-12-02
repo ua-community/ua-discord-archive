@@ -1,0 +1,2 @@
+Don't we have a previous discord <-> ATproto mapping? We could backfill history from discord, even with the right authors (would need to get consent/OAuth from everyone).
+And imo there is nothing stopping closing up discord. Just migration pains are always there.
