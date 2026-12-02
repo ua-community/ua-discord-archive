@@ -1,0 +1,1 @@
+Do I own the data in a space? I thought I just get permission to write to a space and the data is stored with the identity that created it?
