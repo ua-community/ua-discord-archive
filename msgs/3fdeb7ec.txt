@@ -1,0 +1,1 @@
+rerunning my evaluation on it, still have to understand the technical parts better but for ua it should already be good enough? would just be cool to bridge and sync our discord so we can see scaling with a medium size dataset ?
