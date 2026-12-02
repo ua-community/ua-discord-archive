@@ -10,3 +10,4 @@ https://discord.com/channels/1309454711392305192/1498999633412751411/15776975648
 https://mu.social/profile/scarnecchia.net/post/3n3nwgv23yc27
 https://bsky.app/profile/tokono.ma/post/3n3oy5zmhhc2k
 https://webmcp.com/ecosystem-tracker
+https://malspark.com/blog/malicious-gguf-models-hugging-face/
