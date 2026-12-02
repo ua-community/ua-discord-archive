@@ -1,0 +1,1 @@
+If it runs and loads fast under wasm it will run super fast on actual hardware
