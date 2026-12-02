@@ -1,0 +1,1 @@
+(user)  i have a little sidetrack to test companion extension sync from orion mobile chrome and vivaldi, as we dont. have sync server anymore in new design i am trying iroh wasm. form webextension. lets hope it works this would be so cool
