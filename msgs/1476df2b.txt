@@ -1,0 +1,1 @@
+Part of it is also just what’s the min Linux chromium stack we can boot. As that’s interesting for sbc too
