@@ -1,0 +1,1 @@
+namespaced lexicon sets, xrpc defs, and then add the thing that declares adherence (could also be a lexicon i guess).
