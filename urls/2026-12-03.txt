@@ -2,3 +2,4 @@ https://github.com/colibri-social/colibri.social/
 https://x.com/eastdakota/status/2128329678633287903?a=ca12bP2vx6fw1enw8_w&s=20
 https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities
 https://words.filippo.io/nsa-advisory/
+https://mastodon.mauve.moe/web/@briankrebs@infosec.exchange/117723085846829022
