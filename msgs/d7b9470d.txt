@@ -1,0 +1,1 @@
+Eg "This atproto-based application adheres to the Hundred Percent Portability Standard, click here to run the test suite proving it."
