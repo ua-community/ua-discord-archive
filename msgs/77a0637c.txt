@@ -1,0 +1,1 @@
+Likely the only way to do that is some kind of standard or convention that is opted-in to.
