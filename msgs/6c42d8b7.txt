@@ -1,0 +1,1 @@
+as i said above, the only way is for apps to declare support.
