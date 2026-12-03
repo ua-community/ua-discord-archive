@@ -1,0 +1,1 @@
+I've all three self hosted using around 300MiB on top of sqlite
