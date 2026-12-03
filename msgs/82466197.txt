@@ -1,0 +1,1 @@
+I.e. you'd only self host the whole thing if you don't want the PDS provider and the API, whoever's running either, getting cleartxt
