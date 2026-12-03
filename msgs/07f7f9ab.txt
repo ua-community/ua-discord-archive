@@ -1,0 +1,1 @@
+was thinking along the lines of publishing a definition of the api that consumes the app's lexicons. you couldn't prove a negative, eg if the app drifts a bit. but any popular app ends up having other "front-ends", perhaps even codegen'd from the declarative api def + lexicon combo, so that's community alarm at that point.
