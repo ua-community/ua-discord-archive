@@ -4,3 +4,4 @@ https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptograp
 https://words.filippo.io/nsa-advisory/
 https://mastodon.mauve.moe/web/@briankrebs@infosec.exchange/117723085846829022
 https://colibri.social/invite/did:plc:im4t4dhhpkgkbirssw3onuxp/GFEDqmgkaf
+https://hatchery.build/blog/the-bitter-lesson-for-agent-memory
