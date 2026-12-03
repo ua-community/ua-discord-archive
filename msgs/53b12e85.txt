@@ -1,0 +1,1 @@
+For standard users, they'd have the PDS be running on their home atproto provider anyways so that already buys a lot politically speaking without needing to self host anthring.
