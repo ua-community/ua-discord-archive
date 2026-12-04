@@ -1,0 +1,1 @@
+400 tok/s on 3090. Curious how it’s gonna compare to the 27b when that comes out (hopefully early next week) https://x.com/tech2wild/status/2128729464326770993
