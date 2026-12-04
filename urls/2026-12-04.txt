@@ -2,3 +2,4 @@ https://x.com/alibaba_qwen/status/2128672205282435077?a=3lJxh7ao2oBeHE0N4vs&s=46
 https://chromium-review.googlesource.com/c/chromium/src/+/8899931
 https://www.iroh.computer/blog/iroh-the-nsa-and-pqc
 https://blog.dottxt.ai/your-open-model-isnt-bad-at-tool-calling.html
+https://x.com/tech2wild/status/2128729464326770993
