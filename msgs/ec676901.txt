@@ -1,0 +1,1 @@
+Spent the past day working on tidying repos on folknet, ci, build infra, etc. also building DAG map of all the part of xe and how they fit together. Goal being to streamline parts that can be independent and progress in parallel
