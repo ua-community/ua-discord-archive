@@ -1,0 +1,1 @@
+One change to XeOS is I’m testing moving the bases out to their own repo that is essentially everything to boot into Linux Wayland (+chromium) appliance. Without any additional xe code on top. The goal being to draw a clean line between the base and XeOS dist on top. This base can be independently tested in virtual and real lab.
