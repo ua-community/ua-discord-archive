@@ -1,0 +1,1 @@
+Antigravity has a CLI called agy but watch out, if you use the custom-agent feature, default path for puppeteering it, it uses 4x usage.
