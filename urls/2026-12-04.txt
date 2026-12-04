@@ -3,3 +3,4 @@ https://chromium-review.googlesource.com/c/chromium/src/+/8899931
 https://www.iroh.computer/blog/iroh-the-nsa-and-pqc
 https://blog.dottxt.ai/your-open-model-isnt-bad-at-tool-calling.html
 https://x.com/tech2wild/status/2128729464326770993
+https://handbook.modular.com/
