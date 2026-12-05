@@ -1,0 +1,1 @@
+You can totally host your own mail servers, or, you could use a forwarding MTA for this.
