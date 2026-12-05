@@ -1,0 +1,1 @@
+I'm guessing they have some clever plans for this though. I'm guessing they want to front the whole atproto as a single email host and then do DID reputation atproto side to protect their sender IPs.
