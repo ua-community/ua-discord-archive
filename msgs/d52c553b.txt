@@ -1,0 +1,1 @@
+Its ok in real life, ill add fps counter to it. Think gpu composed parts probably smoother than actual canvas. Some interactions moving between diff types of views need work. But as a mostly zero shot use the sdk and make something cool its not bad.
