@@ -1,0 +1,1 @@
+This'd be introducing tension between the domain custodian and the email host for possibly little practical benefits
