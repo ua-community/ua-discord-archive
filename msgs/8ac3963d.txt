@@ -1,0 +1,3 @@
+I guess my confusion and desires stem from the incompatabilites of email vs atproto. In other words, instead of myaddress@randomatapp, what if myaddress@atmail.com where the address would be the same no matter which atproto app I got the email service form.
+
+In other words, separating address custody from the hosting. Right now, if someone else wants to do email on atproto, I can't exit easily since the address is dman-os@comail.at.
