@@ -1,0 +1,1 @@
+the choice of "always keep a window open" vs "sensitive and complex operations across multiple scopes" is a good illustration of fighting the platform.
