@@ -1,0 +1,1 @@
+Yeah - it's incredible hard. My first prototypes for Web Intents years ago used SharedWorkers and storage events  on IndexedDb that worked across origins. That got shut down with the lock on privacy and you end up with these types of gymnastics.
