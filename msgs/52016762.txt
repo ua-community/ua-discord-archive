@@ -1,0 +1,1 @@
+Rtx3090 vgpu (gpu slicing virtualization for VMs). Side-quest completed. Tried multiple times before cracking it with diff model and custom hardware harness. Neon and Astra (reviews) was the winner by long shot.
