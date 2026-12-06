@@ -1,0 +1,1 @@
+I’m almost done with my vgpu driver for rtx3090 side quest. Learned a ton and first thing I’ve tried using formal verification on. Few more perf wrinkles to iron out and should be good.
