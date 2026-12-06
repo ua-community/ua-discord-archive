@@ -7,3 +7,4 @@ https://x.com/norpadon/status/2129345181849915623?a=kza0WC8-Qfa0Ky3pWQk&s=46
 https://x.com/utmapp/status/2129359820654563531?s=46
 https://www.reddit.com/r/VFIO/comments/1yecbwt/vgpu_on_nvidia_free_at_last_introducing_openiov/?share_id=G7umnDvLtclSl8K9xs1-R&utm_medium=ios_app&utm_name=iossmf&utm_source=share&utm_term=1
 https://vgpu.io/blog/open-iov-vgsp/
+https://github.com/luke/open-iov-3090-rs
