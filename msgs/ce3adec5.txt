@@ -1,0 +1,1 @@
+The other day I saw some suggest about web components exposing webmcp and I thought that was a really good building block.
