@@ -1,0 +1,13 @@
+https://extensibleweb.app looks very cool!
+
+Sounds very similar to my thing: https://diffuse.sh
+Well, the platform behind the audio bits.
+
+My approach doesn’t have a plugin system, but instead uses a set of custom DOM elements that contain the composable logic which you may or may not use.
+It also doesn’t have a permission system like yours.
+You can connect it to an agent as well, but over WebMCP (which itself is an extension/feature).
+
+In my system there’s two kinds of top-level building blocks: interfaces and features.
+The latter is executed in every interface.
+
+Have you played with similar tools like https://patchwork.inkandswitch.com/ and https://tonk.network/ ?
