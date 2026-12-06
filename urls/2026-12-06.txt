@@ -9,3 +9,4 @@ https://www.reddit.com/r/VFIO/comments/1yecbwt/vgpu_on_nvidia_free_at_last_intro
 https://vgpu.io/blog/open-iov-vgsp/
 https://github.com/luke/open-iov-3090-rs
 https://discord.gg/pf9nMGYUB
+https://www.youtube.com/watch?v=V_0X4VxchyA
