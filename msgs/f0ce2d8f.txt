@@ -1,0 +1,1 @@
+also great tip about orion not aware of any other well enough supported browser where currently direct sync of bookmarks and tabs would be possible
