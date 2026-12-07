@@ -1,0 +1,1 @@
+Thinking about composing chromium processes running in separare microvms + vgpu. Seems quite doable and actually a place where having vgpu stuff done in software in front of gpu rather than locked in hardware is actually good. Its possible while I dont think it would be using sr-iov.
