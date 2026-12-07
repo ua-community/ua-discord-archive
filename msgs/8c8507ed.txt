@@ -1,0 +1,1 @@
+So might be able to set config to say which partition runs in what GPU
