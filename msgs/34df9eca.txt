@@ -1,0 +1,1 @@
+no this is relay only, full p2p would need udp/ socket which would only be possible with custom browser on ios.
