@@ -1,0 +1,1 @@
+I would say that's the main dimension. That's my whole reason for using WebMCP, to edit the software itself and extend it through various tiles. Technically it can even lock itself out because the WebMCP tools code itself is a tile (aka. feature) 🙈
