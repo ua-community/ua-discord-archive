@@ -1,0 +1,1 @@
+Gonna be making a web frontend for my agent with a way to edit itself from inside itself. Gonna get my non-techy partner to mess with it to see if he can get it to customize itself and make lil webapps for him through it.
