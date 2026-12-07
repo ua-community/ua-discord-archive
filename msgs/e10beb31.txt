@@ -1,0 +1,4 @@
+```Practical consequences
+Isolation: the GMMU isolates GPU contexts from each other; the SMMUv3 isolates the GPU as a device from the rest of the host or other VMs.
+Passthrough: with the GPU assigned to a VM, the guest driver owns the GMMU tables, while the hypervisor owns SMMUv3 stage 2.
+Performance: only sysmem-aperture accesses cross the SMMU, so its TLB misses and walk cost apply to host-memory DMA, not to VRAM accesses.```
