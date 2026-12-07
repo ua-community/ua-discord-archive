@@ -1,0 +1,1 @@
+component-level extensibility gets complex fast and there's no built-in feedback loop at the level of web imports
