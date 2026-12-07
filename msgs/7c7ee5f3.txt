@@ -1,0 +1,1 @@
+IMO it'd be nice if the "everything app" was a self modifiable OS. Getting an llm onto a desktop with a coding environment can get you pretty far.
