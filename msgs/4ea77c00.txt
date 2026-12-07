@@ -1,0 +1,1 @@
+I did something similar with TryXeOS app on osx. It uses micro vm to run in and then for GPU it’s mapped back to host so we get full speed rendering
