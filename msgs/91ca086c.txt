@@ -1,0 +1,1 @@
+but that's only one part of a copy->change->announce loop (that can be infinitely re-looped by n people)
