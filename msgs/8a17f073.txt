@@ -1,0 +1,6 @@
+Yeah I think this is a trap I fell in. You have to have a somewhat good understanding of how the components fit together in order to build on it.
+Currently on the surface it doesn’t indicate at all which components are used.
+But I guess you could say the same about lexicons, you gotta peek a little bit behind the curtain to see what’s up.
+ATProto has a lot of tools that help with this, I think that’s a big part of it.
+
+Docs and an agent help a lot here though. WebMCP is pretty good in my case.
