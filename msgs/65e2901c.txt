@@ -1,0 +1,1 @@
+Tiles is a cool concept. For my use case I wanted to try to do the leas amount possible. e.g. any web browser on my local network, zero frameworks or dependencies.
