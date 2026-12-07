@@ -1,0 +1,1 @@
+but for us the big win is we can allow cross device tab and bookmark sync without us seeing or storing the data and iroh is already trusted in community. p2p would be nicer but if machines are on same lan we could add local relay to a .local or mdns domain
