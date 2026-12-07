@@ -1,0 +1,1 @@
+atproto is nice for at least having on-network provenance that isn't domain-locked, good for the attribution party maybe.
