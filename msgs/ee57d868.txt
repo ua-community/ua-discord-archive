@@ -1,0 +1,1 @@
+But the way I was routing to GPU would need to change. With the vgpu for 3090 I can give microvms their own isolated GPU
