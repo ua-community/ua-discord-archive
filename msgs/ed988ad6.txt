@@ -1,0 +1,1 @@
+But then I also want to compose all them together on GPU so how that works I don’t know. Would break isolation
