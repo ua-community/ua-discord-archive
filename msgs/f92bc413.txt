@@ -1,0 +1,1 @@
+Also someone managed to get the hardware nvidia grid version unlocked too, though that doesn’t work with stock drivers. So overall good times for vgpu on team green
