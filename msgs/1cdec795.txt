@@ -1,0 +1,1 @@
+It works now on 2080, 3090, 5090, and spark. Need someone with 40 series to help test
