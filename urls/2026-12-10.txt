@@ -3,3 +3,4 @@ https://paul.kinlan.me/projects/reactive-prompts/
 https://paul.kinlan.me/projects/reactive-agents/
 https://github.com/PaulKinlan/NotebookLM-Chrome
 https://paul.kinlan.me/projects/f/
+https://interoperable-context.org
