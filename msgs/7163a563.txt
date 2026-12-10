@@ -1,0 +1,2 @@
+It hasn't stuck yet in daily practice but FolioLM does a lot of things I want, is the first web extension where I really can see myself embueing my web browsing into it, and can picture it providing a real sense of agency to me. Very inspirational work, thank you!
+https://github.com/PaulKinlan/NotebookLM-Chrome
