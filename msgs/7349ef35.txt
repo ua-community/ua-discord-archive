@@ -1,0 +1,1 @@
+Do usermods have access to the IWA layer? Userstyles were sandboxed inside of the page yes? they didn't have to browser surfaces like extensions
