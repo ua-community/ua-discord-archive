@@ -1,0 +1,1 @@
+The group host is optional though isn’t it? It’s a separate spec. I mean, you can set up a space on a regular Atmosphere account and invite people into it. That shouldn’t interfere with anything.
