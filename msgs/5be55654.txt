@@ -1,0 +1,1 @@
+i guess we need to make native rust apps run in the browser now
