@@ -1,0 +1,2 @@
+reactive agents was a clear logical follow up, more watching the data flow! 2024!
+https://paul.kinlan.me/projects/reactive-agents/
