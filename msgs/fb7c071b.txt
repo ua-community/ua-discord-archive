@@ -1,0 +1,2 @@
+the reactive arch sort of culminating in my mind with f, so slick! just a tagged template string for prompts.
+https://paul.kinlan.me/projects/f/
