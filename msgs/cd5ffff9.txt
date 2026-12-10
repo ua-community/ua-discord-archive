@@ -1,0 +1,1 @@
+i've heard people say that sandboxing GPUs and even WebGL and WebGPU have a lot of caveats. I'm not sure why they'd said that but does this move the needle that? is this because you'd reverse engineered the builtin premium capabilites of the hardawre?
