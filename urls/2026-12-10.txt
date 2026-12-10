@@ -8,3 +8,5 @@ https://bsky.app/profile/ngerakines.me/post/3n4ahwmlo522c
 https://hattip.social/nerds
 https://claude.com/resources/articles/explore-artifacts
 https://discord.gg/XwcRA8d2s?event=1392920685533204590
+https://atproto.com/guides/spaces
+https://atmospheregroups.org/spec/
