@@ -1,0 +1,1 @@
+yes [atproto spaces](https://atproto.com/guides/spaces) are different than [atmosphere groups](https://atmospheregroups.org/spec/)!
