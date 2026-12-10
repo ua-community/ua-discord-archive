@@ -1,0 +1,1 @@
+also tried it and it is not faster at all i am not sure if they mean startup which is true of course if they start the browser engine at same time. but scrolling is worse wihc is one of the most important bottlenecks. they have a few gimmic animations that are smooth but would be possible in web too but would get old fast
