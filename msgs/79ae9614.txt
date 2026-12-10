@@ -1,0 +1,4 @@
+I really enjoyed a lot of your work and posting (user) ! You were really thinking of llm stuff so early, and I didn't really notice, it didn't click for me, but I've variously stumbled side-ways into your works repeatedly and also just gone back and read a bunch of times. It's an incredible treat!
+
+`reactive-prompts` was such a clear clean elegant prompt ⨯ signals idea, just makes such good sense. 
+https://paul.kinlan.me/projects/reactive-prompts/
