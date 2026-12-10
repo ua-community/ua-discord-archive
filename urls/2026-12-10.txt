@@ -2,3 +2,4 @@ https://x.com/thdxr/status/2130680177243852956?a=SPAo7S5Dq2INMLUVHjg&s=46
 https://paul.kinlan.me/projects/reactive-prompts/
 https://paul.kinlan.me/projects/reactive-agents/
 https://github.com/PaulKinlan/NotebookLM-Chrome
+https://paul.kinlan.me/projects/f/
