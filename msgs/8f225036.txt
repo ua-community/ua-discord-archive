@@ -1,0 +1,1 @@
+i wonder how many Drive Writes Per Day they're pulling on their NVMe. absurd to think of how fast some shops are burning through these things. suddenly worth paying 3x for the write-optimized editions.
