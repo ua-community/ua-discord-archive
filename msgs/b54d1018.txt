@@ -1,0 +1,1 @@
+you should make a little application that takes two+ vidoes and gives you a mixer or turntables  so that you can literally mix two videos live - and then have the two visualizations mixed too
