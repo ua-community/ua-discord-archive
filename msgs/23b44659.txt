@@ -1,0 +1,1 @@
+a model just pointed me at https://github.com/PolymerLabs/arcs but I'm not able to find much information about the project and its context. anyone here know anything about this?
