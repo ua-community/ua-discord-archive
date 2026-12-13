@@ -1,0 +1,1 @@
+yes, the specification problem is the hardest. ultimately it comes down to "who is requesting this feature, and how will they be satisfied about the result?"
