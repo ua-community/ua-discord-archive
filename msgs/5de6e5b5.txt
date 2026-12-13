@@ -1,0 +1,1 @@
+I just realized you cannot install Peak on forks. you have to be a repo owner.
