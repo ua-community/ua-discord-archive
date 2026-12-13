@@ -1,0 +1,5 @@
+i have been thinking to make **agentic AI easier to understand**, i wrote **blogs**, thought it would be better to have a visual way to learn, so build this some kind of a **visual lab** [i refered cooking metaphor to explain the concept] 
+https://harshil-kumar-4.github.io/Culinary-Architecture-of-Agentic-AI/ 
+https://harshils.hashnode.dev/series/culinary-architecture-agentic-ai
+
+i would like to hear **your thoughts** on this approach, any **feedbacks** on how i can inprove this next time
