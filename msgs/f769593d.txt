@@ -1,0 +1,1 @@
+i made this OS Ui just as playground to try some things for sandboxing and the extension api but it feels so good that i started working in it just fullscreen and its much better than i expected.  being able to fix the things macos does wrong is so satisfying. this is basically the darc window destructured onto a desktop.
