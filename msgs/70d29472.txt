@@ -1,0 +1,1 @@
+can you do WM/background app mgmt from a launcher in android?
