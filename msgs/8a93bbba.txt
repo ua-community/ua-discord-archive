@@ -1,0 +1,1 @@
+the main thing I'm relying on is Lexicons/XRPC from ATProto
