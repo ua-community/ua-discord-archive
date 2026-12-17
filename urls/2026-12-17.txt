@@ -1,1 +1,2 @@
 https://github.com/openai/mcp-extensions
+https://tastelabs.com/
