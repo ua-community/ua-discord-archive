@@ -5,3 +5,4 @@ https://wiki.nura.eco/wiki/Devices
 https://github.com/scottjenson/UberTabber
 https://youtu.be/D3N039ZUdR4?si=umUVjCkKDrnbjnT5
 https://thinkingmachines.ai/news/inkling-interaction/
+https://www.terra.security/blog/1leak-1password-autofill-leak
