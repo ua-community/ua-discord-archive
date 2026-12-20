@@ -1,0 +1,1 @@
+So a user could just go add a tabbed browser UI if they wanted, but there won't be one built-in.
