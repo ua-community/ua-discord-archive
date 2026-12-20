@@ -1,1 +1,2 @@
 https://thinkingmachines.ai/news/tinkerbench/
+https://openai.com/index/how-we-built-intelligent-ui/
