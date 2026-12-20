@@ -1,0 +1,1 @@
+The whole design is web engine stripped down, with fewest possible GUI primitives (window, command bar), and an extensibility model where whatever is usually "a browser feature" is added by the user.
