@@ -1,0 +1,1 @@
+That's rather pessimistic no? Especially with "agents are the final UI" thinking this is brushing against? I can see how this applies to GUI more than anything but for everything else, why invent again?
