@@ -1,0 +1,1 @@
+I made a thing that lets you MCP into websites, mainly so I could automate the family's groceries bill, its hosted by this weird octopus software factory cluster that runs on at-proto identities and is a PDS but it publishes its own source to at-proto (com.lopecode.module|bundle). I wanted to get off git entirely.
