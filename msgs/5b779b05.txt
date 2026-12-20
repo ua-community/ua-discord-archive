@@ -1,0 +1,1 @@
+It's easier than ever to adopt and "use" new software. So much of my daily use depends on CLIs and libraries I've not even seen interface examples of.
