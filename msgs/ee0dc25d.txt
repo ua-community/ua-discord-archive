@@ -1,0 +1,4 @@
+Peek has a couple of intentional design constraints:
+
+- No tabs
+- No prompt UI
