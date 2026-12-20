@@ -3,3 +3,4 @@ https://openai.com/index/how-we-built-intelligent-ui/
 https://maevyn.codes/decoherence
 https://stratechery.com/2026/salesforce-ai-force-agents-as-ui-the-race-to-headless/
 https://stratechery.com/2026/skydive-the-transition-period-claude-widgets/
+https://claude.com/resources/articles/make-widgets
