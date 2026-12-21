@@ -1,0 +1,1 @@
+no not cloudflare OS. I prefer using anthropic tools, so when I ask it to make a design it will use Claude Code + Artifacts. It uses a fly machine (spin up time of 2 seconds) to run stuff like claude code, but most services are CloudFlare workers.
