@@ -1,0 +1,1 @@
+I'd like to figure out a good way to access intermediate tool calls, and thinking traces but not sure
