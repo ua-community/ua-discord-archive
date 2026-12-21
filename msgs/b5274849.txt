@@ -1,0 +1,1 @@
+a task tracker is useful for that kind of metadata. I record tokens spent and session_id  and such like so I can run post mortem using just the task tracker.
