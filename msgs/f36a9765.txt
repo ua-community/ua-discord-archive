@@ -1,0 +1,1 @@
+I mainly do rust dev and it's very resource hungry
