@@ -1,0 +1,1 @@
+each task creates its own git for the task, which is assembled jsut for that job, its deleted after 3 days, but its enough for a claude to be able to implement and give it to another agent for review, so these are very short lived git sessions, much faster to start and fork and review and pass between agents. They are not the archived history, thats the at-proto records.
