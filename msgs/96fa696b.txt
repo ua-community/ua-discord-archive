@@ -1,0 +1,1 @@
+I've wanted to use that to add artifacts support for the workspace
