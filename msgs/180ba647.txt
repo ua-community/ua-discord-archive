@@ -1,0 +1,2 @@
+what you might like is I avoid git and publish all the code on at-proto, so the service that deploys services is here https://atproto.at/uri/at://did:plc:4gi7shchl6byhpebkv5qt53d/com.lopecode.module/3n52z6icx42ud
+and on deployment it always records the source to at-proto so they are all online too. CloudFlare makes sense if Javascript native, their execution environment is better than everything IFF you are writing all services in Javascript.
