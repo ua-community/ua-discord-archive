@@ -1,0 +1,1 @@
+Other than that, I'm using reactions, online indicators and so forth to indicate bot activity. Plus thread based rules on how they communicate
