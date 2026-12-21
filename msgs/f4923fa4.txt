@@ -1,0 +1,1 @@
+like 1.6Gb. some of this is a consequence of the way I bundle, but its hard to do swarms if each has to start with a 1.6Gb download.
