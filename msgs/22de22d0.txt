@@ -1,0 +1,1 @@
+Might be more efficient on Hetzner but fly machines are so fast to start and stop I prefer the elasticity to respond to demand.
