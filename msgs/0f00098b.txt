@@ -1,0 +1,1 @@
+https://ver.ooo/blog/sealab filed under "malleable software". The same instance can be used both for developing new sw and developing itself. Good thinking about resource isolation with systemd units and namespacing with podman containers.
