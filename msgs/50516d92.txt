@@ -1,0 +1,6 @@
+> Hmm, services for the factory itself?
+yeah like secret storage, issue tracker, VM manager, database, pubsub, connectors to thinkgs like whats app, email  etc.
+
+These are dirt cheap cloudflare control planes services. Claude is spun up on demand from fly.io and uses the services. Some services are always on, like listening to at-proto firehose (that one is quite sophisticated). 
+
+I like the idea of using Colibri as as a general notification channel. Currently I get DMs from the bot but that loses the concept of a topic so its hard to know which one I can ignore.
