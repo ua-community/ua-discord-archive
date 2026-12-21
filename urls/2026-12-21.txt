@@ -8,3 +8,4 @@ https://atproto.at/uri/at://did:plc:4gi7shchl6byhpebkv5qt53d/com.lopecode.module
 https://colibri.social/invite/did:plc:rgsucxqxiida6ddk7cknv4u6/NDm6cRSWE8
 https://colibri.social/invite/did:plc:b547othf6o3olfn2gbz4vjgd/CLUcA4TAZy
 https://vibescrobble.com
+https://did.bot
