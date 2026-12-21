@@ -1,0 +1,1 @@
+but I use things like CloudFlare browser to actually run some things, so you can of get compute from the services around and the box is jsut a linux kernel to run claude code which itself is not so demanding (but more demanding than you would think for an API proxy)
