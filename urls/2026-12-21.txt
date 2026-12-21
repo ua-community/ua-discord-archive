@@ -6,3 +6,4 @@ https://claude.ai/artifact/DtLPnpqXEJoErrvYjDPQzu#c5faec11-1cf8
 https://www.cloudflare.com/products/browser-run/?
 https://atproto.at/uri/at://did:plc:4gi7shchl6byhpebkv5qt53d/com.lopecode.module/3n52z6icx42ud
 https://colibri.social/invite/did:plc:rgsucxqxiida6ddk7cknv4u6/NDm6cRSWE8
+https://colibri.social/invite/did:plc:b547othf6o3olfn2gbz4vjgd/CLUcA4TAZy
