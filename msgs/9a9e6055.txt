@@ -1,0 +1,1 @@
+very interesting though. for the swarmtxt thing, I've been trying to figure out how to model git like trunk oriented VCS on top of automerge and lexicons so this is up my alley
