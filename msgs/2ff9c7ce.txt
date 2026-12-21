@@ -1,0 +1,1 @@
+Seems like Raft's thing was the task tracker, but Colibri has nothing like that, so how would you coordinate multiple agents?
