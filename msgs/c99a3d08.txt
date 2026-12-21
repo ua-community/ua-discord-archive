@@ -1,0 +1,1 @@
+git gets bloated. It takes too long to checkout code when agents are generating at full steam
