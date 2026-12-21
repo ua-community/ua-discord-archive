@@ -1,0 +1,1 @@
+one thing that sucks with the current setup is it doesn't really yet have a "drop a CLI and an invite link onto a VM and it just works" experience
