@@ -1,0 +1,1 @@
+I have a software factory on CloudFlare, how would you imagine filling it with tokens and what model would it use? I don't really like the prices outside of subscriptions.
