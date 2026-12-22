@@ -1,0 +1,1 @@
+Combo of harness + remote inference + intelligent ui but still with centralised auth and networking
