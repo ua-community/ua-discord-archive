@@ -1,3 +1,5 @@
 https://grok.com/news/grok-build-adds-mac-vms
 https://pi.dev/roam
 https://github.com/haileyok/diamondback
+https://github.com/PaulKinlan/spec-runtime
+https://aifoc.us/building-a-browser-at-runtime/
