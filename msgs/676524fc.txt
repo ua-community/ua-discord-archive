@@ -1,0 +1,1 @@
+My alternative history for this (or maybe future of the web instead) is that the web has a really tight core defined (permissions, access, sharing, execution) and everything else is built on top of it dynamically at runtime.
