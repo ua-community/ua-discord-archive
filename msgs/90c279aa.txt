@@ -1,0 +1,1 @@
+++, after years of working on non-http web protocols, i think about it in terms of solid core with radical subsets and radical supersets
