@@ -1,0 +1,1 @@
+I been scaling up my machine so I can run 8 Claude's in parallel to get the 2x tokens and token reset maximized on the new opus 5.6. it's hammering it now
