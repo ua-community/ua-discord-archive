@@ -1,0 +1,3 @@
+My talk from the event: The agent drafts the words; code owns the numbers.
+
+Open source, if anyone wants to poke at it: https://github.com/othorai/othor-ai
