@@ -1,0 +1,1 @@
+YESSS, this is great. I did a bunch of work on Web Features / Baseline with Kadir and crew, and something like this was really missing. We only have lowest-common-denominator signals for web feature prioritization.
