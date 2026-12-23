@@ -1,0 +1,1 @@
+and now we have both telemetry and usage data about minimal core, and tools like WF/BCD for being very specific about "profiles" , eg things like Baseline, which we didn't have before.
