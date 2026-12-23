@@ -1,0 +1,1 @@
+I guess Baseline is, somewhat, a look-back approach on the emergent set of "what shipped".
