@@ -1,0 +1,7 @@
+Good morning, everyone.
+
+Good to see so many new members here, and thank you for the last 24 hours: eight new bug reports and four pull requests.
+
+I'm going through each one with care. Feedback and rewards will be on the issue or pull request itself, so keep an eye on yours.
+
+If you're new, say hello and tell us what you're working on.
