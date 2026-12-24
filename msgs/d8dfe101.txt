@@ -1,0 +1,1 @@
+OK I have been working on this for a year. Fully rust browser that plays YouTube videos. Beats botguard. I have tested it in 5 hour plus videos and it's been working well without memory leaks
