@@ -1,0 +1,1 @@
+I tried the AI + Blender thing, it works headlessly in the Cloud. But then I also put it in VR! Cool as hell. I have this idea for a VR makerspace, I have voice and modeling working so maybe I have enough pieces to put it together now. Uses WebXR. Come on Holodeck.
