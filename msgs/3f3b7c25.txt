@@ -1,0 +1,1 @@
+For no-hands QA I use Chrome For Testing + CDP (no playwright anymore). For human in the loop (e.g. agentic shopping) I use the extension I made https://chromewebstore.google.com/detail/lopecode-chrome-driver/bofkmbgffnldngbgadjilaacghlhbano which has been amazing for automating 3rd party stuff.
