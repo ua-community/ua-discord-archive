@@ -1,0 +1,1 @@
+One of the things I like about this is that it's just describing where the entry points are for agents to work with the service.
