@@ -1,0 +1,1 @@
+yeah switched from role based agents (gastown-esq) to worker agent sessions that switch roles via skills because it was much cheaper and faster and more efficient and simpler. The only time I use a different session completely is for adversarial review.
