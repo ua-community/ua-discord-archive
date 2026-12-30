@@ -1,0 +1,10 @@
+Also threw it at kagi summarizer:
+Title: "The GitHub Era Is Over" — Andreas Kling on Building a Browser With Rust, AI & $500K a Year
+
+- Andreas Kling, a former software engineer at Apple and creator of the Ladybird browser, believes the GitHub era of traditional open-source collaboration is ending due to the reduced value of human-generated code.
+- Ladybird is a truly independent browser engine built from the ground up, funded by no-strings-attached sponsorships and donations to ensure privacy and avoid user monetization like default search placement.
+- Kling argues that AI agents provide massive leverage for small teams, allowing Ladybird to maintain a small budget of approximately $500,000 annually while competing with legacy browsers.
+- The project has shifted its development strategy to exclude pull requests from strangers, focusing instead on internal expertise and AI-assisted workflows to minimize the risks of maintaining high-volume, external code contributions.
+- After an initial reliance on C++, the team migrated components to Rust, which provided memory safety and enabled easier multi-threading, despite the language's initial ergonomic challenges.
+- Kling emphasizes the importance of a social safety net in Sweden, noting that its presence allows for higher risk-taking in entrepreneurship compared to the US, where social security is often tied to employment.
+- Reflecting on his personal history, Kling discusses his journey through drug addiction and rehab, which he credits for providing the clarity and life perspective necessary to pursue his current, independent work.
