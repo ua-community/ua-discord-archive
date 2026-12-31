@@ -1,0 +1,9 @@
+built a small dev tool for the "how much am I burning on AI agents?" question: **ashy** 🔥
+
+it reads local token-usage logs (Claude Code, Codex, Cursor, OpenCode, Gemini CLI, 40+ total) and gives you a live dashboard + leaderboard + public profile.
+
+`npx @nikkexe/ashy`
+
+privacy-first: only daily aggregates sync — no prompts/code/chat content leaves your machine.
+
+https://ashyftw.pages.dev
