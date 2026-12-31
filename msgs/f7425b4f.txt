@@ -1,0 +1,1 @@
+Tl;dr OpenBot handles pretty much all of this ootb. I scope my agents based on projects, and they can spawn sub agents. They can also talk to each other (using a homebrew protocol afaik). The cool part is that I started provisioning nextcloud bound to OpenBot on my server for various friends/family
