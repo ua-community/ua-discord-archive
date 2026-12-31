@@ -1,0 +1,5 @@
+Built ashy — see how much your AI coding agents are actually burning.
+
+npx @nikkexe/ashy reads local agent logs (40+ tools), syncs only daily totals, and gives you a live dashboard + leaderboard + shareable profile. No prompts/code ever uploaded.
+
+https://ashyftw.pages.dev
