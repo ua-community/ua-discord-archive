@@ -1,0 +1,1 @@
+I’m tinkering with versions of this, I just mostly use markdown in Git over tangled or knotless atproto forges right now
