@@ -1,0 +1,1 @@
+They launched this very recently, haven’t had a chance to see what protocol. I’m going to experiment with agent-to-agent interactions and see how it handles permissioning https://openbot.run/guides/server-links
