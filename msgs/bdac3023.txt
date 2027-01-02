@@ -1,0 +1,1 @@
+sharing ashy — tracks AI coding-agent token burn across 40+ agents from local logs. live dashboard + leaderboard: https://ashyftw.pages.dev
