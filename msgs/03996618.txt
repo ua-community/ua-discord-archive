@@ -1,0 +1,7 @@
+Past day or two I've been mostly hacking on... 
+
+1. https://github.com/luke/open-iov-rs (vgpu driver for nvidia cards, mostly sec hardening and adding pause/resume)
+2. https://github.com/luke/open-iov-rs-pool/ (elastic vgpu pools, allowing users/agents to add gpu on demand, resize, pause/resume, lease, migrate, etc)
+3. https://github.com/luke/open-iov-rs-macos (brining vgpu to nvidia gpu on mac via egpu)
+
+Brain is now done with gpu related things and will be going back to focus on browsers.
