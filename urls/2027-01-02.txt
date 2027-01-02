@@ -4,3 +4,4 @@ https://github.com/luke/open-iov-rs
 https://github.com/luke/open-iov-rs-pool/
 https://github.com/luke/open-iov-rs-macos
 https://cwervo.github.io/tangible2026/
+https://discord.gg/rUksBQpx?event=1588900419306791094
