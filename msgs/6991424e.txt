@@ -1,0 +1,1 @@
+Head up I disabled the automated gateway check every 5 mins as didn’t see any actual traffic in a while. Models have changed now it’s muse glimmer and deepseek flash 4.1 as main ones. Feel free to enable again if you using it
